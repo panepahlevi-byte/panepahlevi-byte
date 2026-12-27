@@ -50,9 +50,9 @@
   <p>Tools & technologies I wield in my daily quests:</p>
 
   <!-- Extended Skill Icons -->
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=c,js,html,css,git,vscode,mysql,github,cs" />
-  </a>
+<a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=c,cs,python,php,js,html,css,git,vscode,visualstudio,mysql,github"/>
+</a>
 
   <br><br>
 
