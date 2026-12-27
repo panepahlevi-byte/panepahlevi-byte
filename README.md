@@ -51,7 +51,7 @@
 
   <!-- Extended Skill Icons -->
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=c,js,html,css,git,vscode,mysql,github" />
+    <img src="https://skillicons.dev/icons?i=c,js,html,css,git,vscode,mysql,github,c#" />
   </a>
 
   <br><br>
